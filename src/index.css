@@ -1,0 +1,47 @@
+/**
+ * @file Main stylesheet for the application.
+ *
+ * This file imports Tailwind CSS's base, components, and utilities layers,
+ * and it defines global styles and custom utility classes that are applied
+ * throughout the application.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  overflow: hidden;
+  @apply font-sans;
+}
+
+/**
+ * Custom Scrollbar Styling
+ *
+ * The following rules provide a consistent, custom-styled scrollbar across
+ * modern browsers that support it. The design is tailored to match the dark
+ * theme of the application.
+ *
+ * - The first rule block targets Firefox.
+ * - The subsequent `::-webkit-scrollbar` rules target WebKit-based browsers
+ *   like Chrome, Safari, and modern Edge.
+ */
+* {
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #6b6b6b #1f2937; /* thumb color | track color (Firefox) */
+}
+
+/* For Chrome, Safari, and Edge */
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #6b6b6b;
+  border-radius: 20px;
+  border: 2px solid #1f2937;
+}
